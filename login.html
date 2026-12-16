@@ -1,38 +1,54 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Latihan Bootstrap</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - PWeb-4-Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-light">
-    <div class="container">
-        <div class="row justify-content-center align-items-center min-vh-100">
-            <div class="col-md-5">
-                <div class="card shadow">
-                    <div class="card-body p-4">
-                        <h3 class="text-center mb-4">Login</h3>
-                        <form id="loginForm">
-                            <div class="mb-3">
-                                <label for="loginEmail" class="form-label">Email</label>
-                                <input type="email" class="form-control" id="loginEmail" required>
-                            </div>
-                            <div class="mb-3">
-                                <label for="loginPassword" class="form-label">Password</label>
-                                <input type="password" class="form-control" id="loginPassword" required>
-                            </div>
-                            <button type="submit" class="btn btn-primary w-100">Login</button>
-                        </form>
-                        <p class="text-center mt-3 mb-0">
-                            Belum punya akun? <a href="register.html">Register</a>
-                        </p>
-                    </div>
-                </div>
+<body>
+
+  <div class="container-fluid p-0">
+    <div class="row g-0 min-vh-100">
+
+      <!-- Kolom kiri: gambar gunung -->
+      <div class="col-md-6 login-image d-none d-md-block"></div>
+
+      <!-- Kolom kanan: form login -->
+      <div class="col-md-6 d-flex align-items-center justify-content-center bg-white">
+        <div class="login-form-wrap">
+          <h3 class="fw-light mb-4">Welcome back!</h3>
+
+          <form>
+            <div class="mb-3">
+              <input type="email" class="form-control form-control-lg rounded-1" placeholder="Email address" required>
             </div>
+            <div class="mb-3">
+              <input type="password" class="form-control form-control-lg rounded-1" placeholder="Password" required>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="remember">
+              <label class="form-check-label" for="remember">Remember password</label>
+            </div>
+
+            <button type="submit" class="btn btn-signin w-100 py-2 fw-bold text-white">SIGN IN</button>
+          </form>
+
+          <div class="text-center mt-3">
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <div class="text-center mt-4">
+            <small class="text-muted">Belum punya akun? <a href="register.html">Register</a></small>
+          </div>
         </div>
+      </div>
+
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
