@@ -1,13 +1,104 @@
-/* Gaya kustom tambahan */
+/* ===== Umum ===== */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.card {
-    border: none;
-    border-radius: 10px;
+/* ===== Halaman Konten (index) ===== */
+.header-blue {
+  background-color: #4c6ef5; /* biru seperti gambar */
 }
 
-.navbar-brand {
-    font-weight: 600;
+.sidebar-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.dark-card {
+  background-color: #2b2b2b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+}
+
+.dark-card .card-text {
+  color: #e6e6e6;
+  font-size: 0.95rem;
+}
+
+.footer-dark {
+  background-color: #212529;
+}
+
+/* ===== Halaman Login ===== */
+.login-image {
+  background-image: linear-gradient(rgba(30, 80, 160, 0.35), rgba(30, 80, 160, 0.35)),
+                    url("../img/mountain.jpg");
+  background-size: cover;
+  background-position: center;
+  /* Fallback jika gambar belum ada: gradien biru gunung */
+  background-color: #3b6fb5;
+}
+
+.login-form-wrap {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+}
+
+.login-form-wrap .form-control {
+  border-color: #cfcfcf;
+}
+
+.btn-signin {
+  background-color: #3d6df2;
+  border: none;
+}
+
+.btn-signin:hover {
+  background-color: #2f5ad0;
+}
+
+.forgot-link {
+  color: #2f6fe0;
+  text-decoration: underline;
+  font-size: 0.95rem;
+}
+
+/* ===== Halaman Register ===== */
+.rainbow-bar {
+  height: 6px;
+  border-radius: 4px;
+  background: linear-gradient(to right,
+    #a8d08d 0%, #d4e8a1 14%, #f5e27a 28%, #f2a65a 42%,
+    #e46c6c 56%, #c98bb9 70%, #7f9be0 84%, #5bc0de 100%);
+}
+
+.btn-register {
+  background-color: #5b8dd6;
+  border: none;
+}
+
+.btn-register:hover {
+  background-color: #4a7bc0;
+}
+
+.btn-signin-green {
+  background-color: #6bb356;
+  border: none;
+}
+
+.btn-signin-green:hover {
+  background-color: #5a9c47;
+}
+
+/* Kotak "I Agree" */
+.agree-box {
+  border-color: #cfcfcf;
+  background: #fff;
+}
+
+/* Input register */
+#register-page .form-control,
+.form-control-lg.rounded-2 {
+  border-color: #cfcfcf;
 }
