@@ -32,7 +32,7 @@ body {
 /* ===== Halaman Login ===== */
 .login-image {
   background-image: linear-gradient(rgba(30, 80, 160, 0.35), rgba(30, 80, 160, 0.35)),
-                    url("../img/mountain.jpg");
+                    url("../img/mountain.jpeg");
   background-size: cover;
   background-position: center;
   /* Fallback jika gambar belum ada: gradien biru gunung */
