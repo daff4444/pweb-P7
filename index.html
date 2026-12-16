@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Bootstrap - Halaman Konten</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">PWeb-4-Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Utama -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Kolom Kiri: Konten -->
+            <div class="col-md-8">
+                <h1>Halaman Konten</h1>
+                <p class="lead">Ini adalah halaman konten yang dibuat menggunakan Bootstrap.</p>
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Komponen Bootstrap</h5>
+                        <p class="card-text">Halaman ini mendemonstrasikan penggunaan grid, navbar, card, dan tombol.</p>
+                        <a href="#" class="btn btn-primary">Tombol Contoh</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Kolom Kanan: Sidebar -->
+            <div class="col-md-4">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action active">Menu Samping 1</a>
+                    <a href="#" class="list-group-item list-group-item-action">Menu Samping 2</a>
+                    <a href="#" class="list-group-item list-group-item-action">Menu Samping 3</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2025 Latihan Bootstrap</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
